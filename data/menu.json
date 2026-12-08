@@ -1,0 +1,171 @@
+{
+  "_readme": "Agra menu. Edit names, descriptions and prices here; the website updates automatically. price: a number with a dot (6.5 = 6,50 EUR) or null if unknown. veg: true shows the vegetarian badge. image: path to a photo in images/dishes/ (leave empty to show the category illustration). popular: true shows the 'Popolare' tag. source: where the price was taken from during setup (sito = agra-take-away-indiano.it, justeat = Just Eat listing). Delete 'source' once the owner has confirmed the price.",
+  "currency": "EUR",
+  "lastChecked": "2026-12-08",
+  "categories": [
+    {
+      "id": "offerte",
+      "icon": "combo",
+      "name": { "it": "Menù & Offerte", "en": "Combo deals" },
+      "items": [
+        { "id": "menu-maxi-kebab", "name": "Menù Maxi Kebab", "price": 6.9, "veg": false, "popular": false, "image": "", "source": "justeat",
+          "desc": { "it": "Kebab + patatine fritte + bevanda", "en": "Kebab + fries + drink" } },
+        { "id": "menu-agra-deal", "name": "Menù Agra Deal", "price": 17.5, "veg": true, "popular": false, "image": "", "source": "justeat",
+          "desc": { "it": "2 Falafel Kebab o 2 Pakora Kebab + 2 antipasti (Samosa o Allo ki Tikki) + 2 bevande", "en": "2 Falafel Kebab or 2 Pakora Kebab + 2 starters (Samosa or Allo ki Tikki) + 2 drinks" } },
+        { "id": "menu-coppia", "name": "Menù Coppia", "price": 18.9, "veg": false, "popular": false, "image": "", "source": "justeat",
+          "desc": { "it": "2 Kebab Classico + 2 antipasti (Samosa o Allo ki Tikki) + 2 bevande", "en": "2 Classic Kebab + 2 starters (Samosa or Allo ki Tikki) + 2 drinks" } }
+      ]
+    },
+    {
+      "id": "kebab",
+      "icon": "wrap",
+      "name": { "it": "Kebab", "en": "Kebab" },
+      "items": [
+        { "id": "doner-panino-kebab", "name": "Doner Panino Kebab", "price": 4.3, "veg": false, "popular": false, "image": "", "source": "sito",
+          "desc": { "it": "Carne girarrosto, insalata, patate fritte e pomodoro", "en": "Rotisserie meat, salad, fries and tomato" } },
+        { "id": "doner-kebab", "name": "Doner Kebab", "price": 4.5, "veg": false, "popular": false, "image": "", "source": "sito",
+          "desc": { "it": "Carne girarrosto, insalata, patate fritte e pomodori", "en": "Rotisserie meat, salad, fries and tomatoes" } },
+        { "id": "maxi-kebab", "name": "Maxi Kebab", "price": 5.5, "veg": false, "popular": false, "image": "", "source": "sito",
+          "desc": { "it": "Carne girarrosto, formaggio, insalata e patate fritte", "en": "Rotisserie meat, cheese, salad and fries" } },
+        { "id": "indian-kebab", "name": "Indian Kebab", "price": 5.5, "veg": false, "popular": false, "image": "", "source": "justeat",
+          "desc": { "it": "Carne di pollo, insalata e patate fritte", "en": "Chicken, salad and fries" } },
+        { "id": "kebab-in-piatto", "name": "Kebab in Piatto", "price": 6.9, "veg": false, "popular": false, "image": "", "source": "sito",
+          "desc": { "it": "Carne girarrosto, patatine fritte, insalata, salse e pane", "en": "Rotisserie meat, fries, salad, sauces and bread" } }
+      ]
+    },
+    {
+      "id": "kebab-vegetariani",
+      "icon": "leafwrap",
+      "name": { "it": "Kebab vegetariani", "en": "Vegetarian kebab" },
+      "items": [
+        { "id": "sabzi-kebab", "name": "Sabzi Kebab", "price": 3.75, "veg": true, "popular": false, "image": "", "source": "sito",
+          "desc": { "it": "Verdure miste e insalata", "en": "Mixed vegetables and salad" } },
+        { "id": "pakora-kebab", "name": "Pakora Kebab", "price": 3.75, "veg": true, "popular": false, "image": "", "source": "sito",
+          "desc": { "it": "Verdure miste in pastella di farina di ceci", "en": "Mixed vegetables in chickpea-flour batter" } },
+        { "id": "falafel-kebab", "name": "Falafel Kebab", "price": 3.75, "veg": true, "popular": false, "image": "", "source": "sito",
+          "desc": { "it": "Falafel, insalata e patate fritte", "en": "Falafel, salad and fries" } }
+      ]
+    },
+    {
+      "id": "secondi",
+      "icon": "bowl",
+      "name": { "it": "Piatti indiani", "en": "Indian mains" },
+      "items": [
+        { "id": "chicken-biryani", "name": "Chicken Biryani", "price": 6.6, "veg": false, "popular": false, "image": "", "source": "sito",
+          "desc": { "it": "Riso con pollo e salsa indiana", "en": "Rice with chicken and Indian sauce" } },
+        { "id": "mot-biryani", "name": "Mot Biryani", "price": 7.8, "veg": false, "popular": false, "image": "", "source": "sito",
+          "desc": { "it": "Riso con carne macinata di agnello e salsa", "en": "Rice with minced lamb and sauce" } },
+        { "id": "chicken-curry-chawal", "name": "Chicken Curry Chawal", "price": 6.8, "veg": false, "popular": false, "image": "", "source": "sito",
+          "desc": { "it": "Pollo al curry, riso e salsa indiana", "en": "Chicken curry, rice and Indian sauce" } },
+        { "id": "motton-curry-chawal", "name": "Motton Curry Chawal", "price": 7.8, "veg": false, "popular": false, "image": "", "source": "sito",
+          "desc": { "it": "Agnello al curry, riso e salsa", "en": "Lamb curry, rice and sauce" } },
+        { "id": "chicken-tandoori", "name": "Chicken Tandoori", "price": 6.9, "veg": false, "popular": false, "image": "", "source": "sito",
+          "desc": { "it": "Pollo al forno speziato, pane, insalata e limone", "en": "Spiced oven-baked chicken, bread, salad and lemon" } },
+        { "id": "chicken-tika", "name": "Chicken Tika", "price": 6.7, "veg": false, "popular": false, "image": "", "source": "sito",
+          "desc": { "it": "Bocconcini di pollo marinati con yogurt, cotti al forno, e pane", "en": "Chicken pieces marinated in yogurt, oven-baked, with bread" } },
+        { "id": "chicken-cuorma-nan", "name": "Chicken Cuorma Nan", "price": 6.3, "veg": false, "popular": false, "image": "", "source": "sito",
+          "desc": { "it": "Pollo speziato con mandorle", "en": "Spiced chicken with almonds" } },
+        { "id": "chicken-malai-nan", "name": "Chicken Malai Nan", "price": 6.6, "veg": false, "popular": false, "image": "", "source": "sito",
+          "desc": { "it": "Pollo speziato, mandorle e panna", "en": "Spiced chicken, almonds and cream" } },
+        { "id": "motton-cuorma-nan", "name": "Motton Cuorma Nan", "price": 7.1, "veg": false, "popular": false, "image": "", "source": "sito",
+          "desc": { "it": "Agnello speziato e mandorle", "en": "Spiced lamb and almonds" } },
+        { "id": "murg-chana", "name": "Murg Chana", "price": 6.5, "veg": false, "popular": false, "image": "", "source": "sito",
+          "desc": { "it": "Pollo con ceci e pane", "en": "Chicken with chickpeas and bread" } },
+        { "id": "motton-chana", "name": "Motton Chana", "price": 7.25, "veg": false, "popular": false, "image": "", "source": "sito",
+          "desc": { "it": "Agnello con ceci e pane", "en": "Lamb with chickpeas and bread" } },
+        { "id": "murgh-dal", "name": "Murgh Dal", "price": 6.5, "veg": false, "popular": false, "image": "", "source": "sito",
+          "desc": { "it": "Lenticchie, pollo e pane", "en": "Lentils, chicken and bread" } },
+        { "id": "motton-dal", "name": "Motton Dal", "price": 6.7, "veg": false, "popular": false, "image": "", "source": "sito",
+          "desc": { "it": "Agnello, lenticchie e pane", "en": "Lamb, lentils and bread" } },
+        { "id": "palak-gosht", "name": "Palak Gosht", "price": 6.7, "veg": false, "popular": false, "image": "", "source": "sito",
+          "desc": { "it": "Spinaci con agnello e pane", "en": "Spinach with lamb and bread" } },
+        { "id": "kofta-nan", "name": "Kofta Nan", "price": 6.6, "veg": false, "popular": false, "image": "", "source": "sito",
+          "desc": { "it": "Polpette di pollo al curry e pane", "en": "Chicken meatballs in curry with bread" } },
+        { "id": "kofta-chawal", "name": "Kofta Chawal", "price": 7.0, "veg": false, "popular": false, "image": "", "source": "sito",
+          "desc": { "it": "Polpette di pollo al curry e riso", "en": "Chicken meatballs in curry with rice" } },
+        { "id": "seekh-kebab", "name": "Seekh Kebab", "price": null, "veg": false, "popular": false, "image": "", "source": "sito",
+          "desc": { "it": "Macinato di pollo al forno, pane, patate fritte e insalata", "en": "Oven-baked minced chicken, bread, fries and salad" } },
+        { "id": "mix-plate-gosht", "name": "Mix Plate Gosht", "price": 11.3, "veg": false, "popular": false, "image": "", "source": "sito",
+          "desc": { "it": "Piatto unico di carne, riso e pane", "en": "Meat platter with rice and bread" } }
+      ]
+    },
+    {
+      "id": "secondi-vegetariani",
+      "icon": "leafbowl",
+      "name": { "it": "Piatti vegetariani", "en": "Vegetarian mains" },
+      "items": [
+        { "id": "palak-panir", "name": "Palak Panir", "price": 6.5, "veg": true, "popular": false, "image": "", "source": "sito",
+          "desc": { "it": "Spinaci con formaggio e pane", "en": "Spinach with cheese and bread" } },
+        { "id": "sabzi-biryani", "name": "Sabzi Biryani", "price": 5.1, "veg": true, "popular": false, "image": "", "source": "sito",
+          "desc": { "it": "Riso con verdure miste e salsa indiana", "en": "Rice with mixed vegetables and Indian sauce" } },
+        { "id": "dal-nan", "name": "Dal Nan", "price": 4.7, "veg": true, "popular": false, "image": "", "source": "sito",
+          "desc": { "it": "Lenticchie e pane indiano", "en": "Lentils and Indian bread" } },
+        { "id": "dal-chawal", "name": "Dal Chawal", "price": 5.7, "veg": true, "popular": false, "image": "", "source": "sito",
+          "desc": { "it": "Lenticchie, riso e salsa", "en": "Lentils, rice and sauce" } },
+        { "id": "chana-masala", "name": "Chana Masala", "price": null, "veg": true, "popular": false, "image": "", "source": "sito",
+          "desc": { "it": "Ceci al curry e pane", "en": "Chickpea curry and bread" } },
+        { "id": "chana-chawal", "name": "Chana Chawal", "price": null, "veg": true, "popular": false, "image": "", "source": "sito",
+          "desc": { "it": "Ceci al curry e riso", "en": "Chickpea curry and rice" } },
+        { "id": "sabzi-kofta", "name": "Sabzi Kofta", "price": 4.9, "veg": true, "popular": false, "image": "", "source": "sito",
+          "desc": { "it": "Polpette di verdure e pane", "en": "Vegetable dumplings and bread" } },
+        { "id": "sabzi-nan", "name": "Sabzi Nan", "price": 4.7, "veg": true, "popular": false, "image": "", "source": "sito",
+          "desc": { "it": "Verdure miste e pane indiano", "en": "Mixed vegetables and Indian bread" } },
+        { "id": "mix-plate-veg", "name": "Mix Plate Veg", "price": 9.6, "veg": true, "popular": false, "image": "", "source": "sito",
+          "desc": { "it": "Piatto unico vegetariano e pane", "en": "Vegetarian platter with bread" } }
+      ]
+    },
+    {
+      "id": "sfiziosita",
+      "icon": "samosa",
+      "name": { "it": "Sfiziosità e antipasti", "en": "Snacks & starters" },
+      "items": [
+        { "id": "falafel-in-piatto", "name": "Falafel in Piatto", "price": 5.3, "veg": true, "popular": false, "image": "", "source": "sito",
+          "desc": { "it": "Falafel, salsa, pane e insalata", "en": "Falafel, sauce, bread and salad" } },
+        { "id": "samosa", "name": "Samosa", "price": null, "veg": true, "popular": false, "image": "", "source": "justeat",
+          "desc": { "it": "Patate, ceci, insalata e salse", "en": "Potatoes, chickpeas, salad and sauces" } },
+        { "id": "allo-ki-tikki", "name": "Allo ki Tikki", "price": null, "veg": true, "popular": false, "image": "", "source": "justeat",
+          "desc": { "it": "Polpette di patate speziate, salsa indiana e insalata", "en": "Spiced potato patties, Indian sauce and salad" } },
+        { "id": "mix-pakora", "name": "Mix Pakora", "price": null, "veg": true, "popular": false, "image": "", "source": "justeat",
+          "desc": { "it": "Verdure miste in pastella di farina di ceci, pane indiano e insalata", "en": "Mixed vegetables in chickpea-flour batter, Indian bread and salad" } }
+      ]
+    },
+    {
+      "id": "pane",
+      "icon": "naan",
+      "name": { "it": "Pane indiano", "en": "Indian bread" },
+      "items": [
+        { "id": "lehsan-nan", "name": "Lehsan Nan", "price": 1.9, "veg": true, "popular": false, "image": "", "source": "sito",
+          "desc": { "it": "Pane all'aglio", "en": "Garlic bread" } },
+        { "id": "kashmiri-nan", "name": "Kashmiri Nan", "price": 1.95, "veg": true, "popular": false, "image": "", "source": "sito",
+          "desc": { "it": "Pane ripieno con frutta secca", "en": "Bread stuffed with dried fruit and nuts" } },
+        { "id": "paratha", "name": "Paratha", "price": 2.2, "veg": true, "popular": false, "image": "", "source": "sito",
+          "desc": { "it": "Pane con burro", "en": "Buttered flatbread" } },
+        { "id": "nan-panir", "name": "Nan Panir", "price": 2.2, "veg": true, "popular": false, "image": "", "source": "sito",
+          "desc": { "it": "Pane ripieno con formaggio indiano", "en": "Bread stuffed with Indian cheese" } },
+        { "id": "kima-nan", "name": "Kima Nan", "price": null, "veg": false, "popular": false, "image": "", "source": "sito",
+          "desc": { "it": "Pane ripieno con carne macinata", "en": "Bread stuffed with minced meat" } }
+      ]
+    },
+    {
+      "id": "bevande",
+      "icon": "can",
+      "name": { "it": "Bevande", "en": "Drinks" },
+      "items": [
+        { "id": "coca-cola-33", "name": "Coca-Cola 33 cl", "price": 1.8, "veg": false, "popular": false, "image": "", "source": "sito",
+          "desc": { "it": "Lattina", "en": "Can" } },
+        { "id": "coca-cola-zero-33", "name": "Coca-Cola Zero 33 cl", "price": 1.8, "veg": false, "popular": false, "image": "", "source": "sito",
+          "desc": { "it": "Lattina, senza zuccheri", "en": "Can, zero sugar" } },
+        { "id": "coca-cola-15", "name": "Coca-Cola 1,5 L", "price": 3.7, "veg": false, "popular": false, "image": "", "source": "sito",
+          "desc": { "it": "Bottiglia", "en": "Bottle" } },
+        { "id": "coca-cola-zero-15", "name": "Coca-Cola Zero 1,5 L", "price": 3.7, "veg": false, "popular": false, "image": "", "source": "sito",
+          "desc": { "it": "Bottiglia, senza zuccheri", "en": "Bottle, zero sugar" } },
+        { "id": "sprite-33", "name": "Sprite 33 cl", "price": null, "veg": false, "popular": false, "image": "", "source": "sito",
+          "desc": { "it": "Lattina", "en": "Can" } },
+        { "id": "acqua-frizzante-50", "name": "Acqua frizzante 50 cl", "price": null, "veg": false, "popular": false, "image": "", "source": "sito",
+          "desc": { "it": "Bottiglia", "en": "Bottle" } },
+        { "id": "te-pesca", "name": "Tè alla pesca", "price": null, "veg": false, "popular": false, "image": "", "source": "sito",
+          "desc": { "it": "Lattina", "en": "Can" } }
+      ]
+    }
+  ]
+}

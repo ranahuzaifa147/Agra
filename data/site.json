@@ -1,0 +1,50 @@
+{
+  "_readme": "Site settings. Change links, phone, hours here. Leave a value empty (\"\") to hide that button. After changing phone or address, also update the JSON-LD block near the top of index.html (marked SEO DATA) so Google sees the same details.",
+
+  "name": "Agra Fast Food",
+  "legalName": "",
+  "vatNumber": "",
+  "phone": "+390519911715",
+  "phoneDisplay": "+39 051 991 1715",
+  "whatsapp": "",
+  "email": "",
+
+  "address": {
+    "street": "Via Giuseppe Petroni 23B",
+    "postcode": "40126",
+    "city": "Bologna",
+    "country": "Italia"
+  },
+
+  "links": {
+    "directOrder": "",
+    "justeat": "https://www.justeat.it/restaurants-agra-take-away-indiano-bologna/menu",
+    "glovo": "https://glovoapp.com/en/it/bologna/stores/agra-fast-food-bol",
+    "deliveroo": "https://deliveroo.it/it/menu/Bologna/centro-storico/agra-2-indian-take-away",
+    "googleMaps": "https://www.google.com/maps/place/Agra+Take+Away+Indiano/@44.4955322,11.3486402,17z/",
+    "directions": "https://www.google.com/maps/dir/?api=1&destination=Agra+Take+Away+Indiano%2C+Via+Giuseppe+Petroni+23B%2C+40126+Bologna",
+    "mapEmbed": "https://www.google.com/maps?q=Agra+Take+Away+Indiano,+Via+Giuseppe+Petroni+23B,+40126+Bologna&z=17&output=embed",
+    "instagram": "",
+    "facebook": ""
+  },
+
+  "google": {
+    "rating": null,
+    "reviewCount": null
+  },
+
+  "hoursConfirmed": false,
+  "hours": [
+    { "day": "mon", "open": "12:00", "close": "23:00" },
+    { "day": "tue", "open": "12:00", "close": "23:00" },
+    { "day": "wed", "open": "12:00", "close": "23:00" },
+    { "day": "thu", "open": "12:00", "close": "23:00" },
+    { "day": "fri", "open": "12:00", "close": "23:00" },
+    { "day": "sat", "open": "12:00", "close": "23:00" },
+    { "day": "sun", "open": "", "close": "" }
+  ],
+
+  "menu": {
+    "showUnpriced": true
+  }
+}
